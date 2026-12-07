@@ -182,7 +182,7 @@ covenant/
 ### 1. Clone and install backend
 
 ```bash
-git clone https://github.com/NUll-O7/Convenant.git
+git clone https://github.com/NoahInOblivion/Convenant.git
 cd Convenant
 
 python3.12 -m venv venv
